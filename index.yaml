@@ -183,6 +183,17 @@ entries:
     version: 0.1.1
   openab:
   - apiVersion: v2
+    appVersion: 0.10.1
+    created: "2026-12-02T12:03:02.921550587Z"
+    description: A lightweight, secure, cloud-native ACP harness that bridges Discord
+      and any ACP-compatible coding CLI.
+    digest: 3f9a191d4b0cc732bca7992400d0baf0aec53f0c3b007ff58f96109ed033e204
+    name: openab
+    type: application
+    urls:
+    - https://github.com/saitama3292-onepunch/openab/releases/download/openab-0.10.1/openab-0.10.1.tgz
+    version: 0.10.1
+  - apiVersion: v2
     appVersion: 3be10b0
     created: "2026-04-10T19:28:38.046938776Z"
     description: Discord ↔ ACP coding CLI bridge (Kiro CLI, Claude Code, Codex, Gemini)
@@ -272,4 +283,40 @@ entries:
     urls:
     - https://github.com/openabdev/openab/releases/download/openab-0.3.3/openab-0.3.3.tgz
     version: 0.3.3
-generated: "2026-04-10T19:28:38.047037464Z"
+  openab-feishu:
+  - apiVersion: v2
+    appVersion: 0.8.3
+    created: "2026-12-02T12:03:03.118273275Z"
+    description: OpenAB + Feishu/Lark — single-pod deployment with gateway (WebSocket
+      by default, optional Cloudflare Tunnel for webhook mode).
+    digest: 73204b633b681ef01d44c286127af37742b33b11fc3541975d35b0f317a72137
+    name: openab-feishu
+    type: application
+    urls:
+    - https://github.com/saitama3292-onepunch/openab/releases/download/openab-feishu-0.1.0/openab-feishu-0.1.0.tgz
+    version: 0.1.0
+  openab-line:
+  - apiVersion: v2
+    appVersion: 0.8.5-beta.9
+    created: "2026-12-02T12:03:03.300320935Z"
+    description: OpenAB + LINE — single-pod deployment with gateway sidecar and optional
+      Cloudflare Tunnel.
+    digest: c90305ca390300d676a0c482bd373d508236a68f07795f527a51d523b0f0eca7
+    name: openab-line
+    type: application
+    urls:
+    - https://github.com/saitama3292-onepunch/openab/releases/download/openab-line-0.1.0/openab-line-0.1.0.tgz
+    version: 0.1.0
+  openab-telegram:
+  - apiVersion: v2
+    appVersion: 0.8.3
+    created: "2026-12-02T12:03:03.471491866Z"
+    description: OpenAB + Telegram — single-pod deployment with gateway and Cloudflare
+      Tunnel sidecar.
+    digest: 3df583dd0f357b5206e1e7ca416bc8ee2d9825fccf2bcc7c55c224310c639070
+    name: openab-telegram
+    type: application
+    urls:
+    - https://github.com/saitama3292-onepunch/openab/releases/download/openab-telegram-0.1.0/openab-telegram-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-12-02T12:03:03.471614869Z"
